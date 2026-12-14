@@ -38,9 +38,8 @@ One-page view with KPIs (total sales, units sold, average price), charts and sli
 3. Removed extra formula cells that were not part of the data
 4. Checked data types (dates, prices, units and sales are in the correct format)
 5. Checked for blank cells and duplicate rows (none found)
-6. Checked text columns for extra spaces and spelling differences (none found)
-7. Added month, month number, quarter and weekday columns from the invoice date
-8. Kept 2 rows with zero units sold because they add $0 to the totals
+6. Added month, month number, quarter and weekday columns from the invoice date
+
  
 ## Key Insights
 - Total sales were $8,684,028 from 17,148,250 units, at an average price of $0.51
